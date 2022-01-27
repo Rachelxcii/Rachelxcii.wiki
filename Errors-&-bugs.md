@@ -1,0 +1,1 @@
+I share here some problems and the solution I found in coding, pc, etc. I hope these solutions can help someone.
