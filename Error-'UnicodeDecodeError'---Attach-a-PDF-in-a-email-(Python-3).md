@@ -3,6 +3,8 @@ The code that gave error was [**_emails.py_**](https://github.com/Rachelxcii/Aut
 <br/>
 On line 18 you can see **_'with open(attachment, 'rb') as at:'_**, previously it was **_'with open(attachment) as at:'_**
 <br/>
+It is important to know: attachment = '/<directory>/<file_name>.pdf>
+<br/>
 <br/>
 This is the error I obtained:
 <br/>
@@ -24,3 +26,9 @@ Traceback (most recent call last):
   UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
 
 ### What was it happening?
+
+
+### Solution
+In this part **_'with open(attachment) as at:'_**, you can use **_'rb'_**, and you obtain: **_'with open(attachment, 'rb') as at:'_**
+
+
