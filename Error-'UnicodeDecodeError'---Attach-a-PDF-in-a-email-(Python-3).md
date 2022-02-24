@@ -17,7 +17,7 @@ File "/home/student-04-405ced35d9bc/emails.py", line 18, in generate_email
   pdf = at.read()
 File "/usr/lib/python3.7/codecs.py", line 322, in decode
   (result, consumed) = self._buffer_decode(data, self.errors, final)
-**_UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte_**
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
 ```
 
 ### What was it happening?
