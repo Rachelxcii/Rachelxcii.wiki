@@ -9,7 +9,7 @@ It is important to know: attachment = '/ < directory > /< file_name >.pdf
 This is the error I obtained:
 <br/>
 <br/>
-'''
+```
 Traceback (most recent call last):
 <br/>
 File "./report_email.py", line 59, in <module>
@@ -25,7 +25,7 @@ File "/usr/lib/python3.7/codecs.py", line 322, in decode
   (result, consumed) = self._buffer_decode(data, self.errors, final)
 <br/>
 **_UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte_**
-'''
+```
 
 ### What was it happening?
 The error is caused because you have to convert the '< file_name >.pdf' to binary format.
