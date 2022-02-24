@@ -28,7 +28,7 @@ The error is caused because you have to convert the '< file_name >.pdf' to binar
 
 ### Solution
 When 'with open()' is used in python, to use the 'rb' mode opens the file in binary format for reading.
-In this part **_'with open(attachment) as at:'_**, you can use **_'rb'_**, and you obtain: **_'with open(attachment, 'rb') as at:'_**
+In this part ```with open(attachment) as at:```, you can use **_'rb'_**, and you obtain: ```with open(attachment, 'rb') as at:```
 This fixes the problem.
 
 
