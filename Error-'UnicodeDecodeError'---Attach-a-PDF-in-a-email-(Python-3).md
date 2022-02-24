@@ -4,14 +4,19 @@ On line 18 you can see **_'with open(attachment, 'rb') as at:'_**, previously it
 This is the error I obtained:
 
 Traceback (most recent call last):
+<br/>
   File "./report_email.py", line 59, in <module>
     main(sys.argv)
+<br/>
   File "./report_email.py", line 54, in main
     message = emails.generate_email(sender, receiver, subject, body, attachment)
+<br/>
   File "/home/student-04-405ced35d9bc/emails.py", line 18, in generate_email
     pdf = at.read()
+<br/>
   File "/usr/lib/python3.7/codecs.py", line 322, in decode
     (result, consumed) = self._buffer_decode(data, self.errors, final)
+<br/>
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
     
     
