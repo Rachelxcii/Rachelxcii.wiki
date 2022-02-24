@@ -1,7 +1,10 @@
 ### Description
 The code that gave error was [**_emails.py_**](https://github.com/Rachelxcii/Automating-Real-World-Tasks-with-Python/blob/main/Qwiklab%20Week%204/emails.py).
 <br/>
-On line 18 you can see **_'with open(attachment, 'rb') as at:'_**, previously it was **_'with open(attachment) as at:'_**
+On line 18 you can see
+```with open(attachment, 'rb') as at:```
+, previously it was
+```with open(attachment) as at:```
 <br/>
 It is important to know: attachment = '/ < directory > /< file_name >.pdf
 <br/>
