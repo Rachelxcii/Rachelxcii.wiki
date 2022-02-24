@@ -9,6 +9,7 @@ This is the error I obtained:
 <br/>
 <br/>
 Traceback (most recent call last):
+<table>
 <br/>
   File "./report_email.py", line 59, in <module>
     main(sys.argv)
@@ -23,5 +24,6 @@ Traceback (most recent call last):
     (result, consumed) = self._buffer_decode(data, self.errors, final)
 <br/>
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
-    
+<table/>
+
 ### What was it happening?
