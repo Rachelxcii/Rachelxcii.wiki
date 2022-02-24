@@ -6,7 +6,8 @@ On line 18 you can see **_'with open(attachment, 'rb') as at:'_**, previously it
 <br/>
 <br/>
 This is the error I obtained:
-
+<br/>
+<br/>
 Traceback (most recent call last):
 <br/>
   File "./report_email.py", line 59, in <module>
@@ -23,4 +24,4 @@ Traceback (most recent call last):
 <br/>
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
     
-    
+### What was it happening?
