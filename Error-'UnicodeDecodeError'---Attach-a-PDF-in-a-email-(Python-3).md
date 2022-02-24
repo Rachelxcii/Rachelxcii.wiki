@@ -26,7 +26,6 @@ File "/usr/lib/python3.7/codecs.py", line 322, in decode
 <br/>
 **_UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte_**
 '''
-<br/>
 
 ### What was it happening?
 The error is caused because you have to convert the '< file_name >.pdf' to binary format.
