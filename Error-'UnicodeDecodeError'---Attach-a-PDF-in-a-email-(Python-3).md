@@ -9,7 +9,7 @@ This is the error I obtained:
 <br/>
 <br/>
 Traceback (most recent call last):
-<p style="padding-left: 40px;">
+<p style="padding-left: 40px;">uhliuh</p>
   <br/>
   File "./report_email.py", line 59, in <module>
     main(sys.argv)
@@ -24,6 +24,6 @@ Traceback (most recent call last):
     (result, consumed) = self._buffer_decode(data, self.errors, final)
   <br/>
   UnicodeDecodeError: 'utf-8' codec can't decode byte 0x93 in position 10: invalid start byte
-</p>
+
 
 ### What was it happening?
