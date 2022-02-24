@@ -3,7 +3,7 @@ The code that gave error was [**_emails.py_**](https://github.com/Rachelxcii/Aut
 <br/>
 On line 18 you can see **_'with open(attachment, 'rb') as at:'_**, previously it was **_'with open(attachment) as at:'_**
 <br/>
-It is important to know: attachment = '/ <directory> /<file_name>.pdf>
+It is important to know: attachment = '/ < directory > /< file_name >.pdf>
 <br/>
 <br/>
 This is the error I obtained:
