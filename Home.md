@@ -1,5 +1,5 @@
 Welcome to the Rachelxcii wiki!
-I share my knowledge with anyone who wants. If you detected an error or something missing please tell, I'm glad to improve this wiki.
+I share my knowledge with anyone who wants. If you detected an error or something missing please tell me, I'm glad to improve this wiki.
 
 ### **Wiki index** (alphabetical order)
 
