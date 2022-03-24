@@ -1,3 +1,4 @@
+[comment]: <> (Errors & Bugs)
 ### Description
 I used to use a mechanical keyboard, concretely Ducky One2 mini and also I use iMac. The problem was that when I tried to write '<' on the screen appeared 'º'. The own keyboard worked correctly, aparente the problem only affects the mechanical keyboard.
 
